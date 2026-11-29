@@ -1,0 +1,14 @@
+{
+  "name": "yuristim",
+  "private": true,
+  "packageManager": "pnpm@9.15.5",
+  "engines": {
+    "node": "22.x"
+  },
+  "scripts": {
+    "dev": "pnpm --filter @yuristim/api dev",
+    "build": "pnpm --filter @yuristim/api build",
+    "typecheck": "pnpm --filter @yuristim/api typecheck",
+    "test": "pnpm --filter @yuristim/api test"
+  }
+}
